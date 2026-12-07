@@ -1,0 +1,25 @@
+<Window x:Class="LecusUtility.MainWindow"
+ xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+ xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+ Title="LECUS UTILITY" Height="820" Width="1320" MinHeight="680" MinWidth="1050"
+ WindowStartupLocation="CenterScreen" Background="{StaticResource Bg}" Foreground="{StaticResource TextMain}"
+ FontFamily="Segoe UI Variable Display" Icon="Assets/lecus_icon.ico">
+ <Grid>
+  <Grid.RowDefinitions><RowDefinition Height="72"/><RowDefinition Height="*"/><RowDefinition Height="30"/></Grid.RowDefinitions>
+  <Border Grid.Row="0" Background="#100B1B" BorderBrush="#2A1B3D" BorderThickness="0,0,0,1">
+   <Grid Margin="26,0"><Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
+    <StackPanel Orientation="Horizontal" VerticalAlignment="Center"><TextBlock Text="✦" FontSize="28" Foreground="#B77BFF" Margin="0,0,14,0"/><StackPanel><TextBlock Text="LECUS UTILITY" FontSize="22" FontWeight="ExtraBold"/><TextBlock Text="WINDOWS • ADVANCED SYSTEM TOOLKIT" FontSize="9" Foreground="{StaticResource TextMuted}" FontWeight="SemiBold"/></StackPanel></StackPanel>
+    <StackPanel Grid.Column="1" Orientation="Horizontal" VerticalAlignment="Center"><Ellipse Width="7" Height="7" Fill="#61D9A0" Margin="0,0,8,0"/><TextBlock x:Name="StatusText" Text="СИСТЕМА ГОТОВА" FontSize="10" Foreground="{StaticResource TextMuted}" VerticalAlignment="Center"/></StackPanel>
+   </Grid>
+  </Border>
+  <Grid Grid.Row="1"><Grid.ColumnDefinitions><ColumnDefinition Width="220"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
+   <Border Background="#0E0A17" BorderBrush="#241832" BorderThickness="0,0,1,0"><DockPanel Margin="14,20">
+    <TextBlock DockPanel.Dock="Top" Text="РАЗДЕЛЫ" FontSize="10" FontWeight="Bold" Foreground="#77698B" Margin="12,0,0,14"/>
+    <StackPanel x:Name="NavPanel"/>
+    <Border DockPanel.Dock="Bottom" Background="#171023" CornerRadius="12" Padding="12" Margin="0,20,0,0"><StackPanel><TextBlock Text="LECUS LOCAL" FontWeight="Bold" FontSize="11"/><TextBlock Text="Инструменты работают локально на этом ПК" TextWrapping="Wrap" Foreground="{StaticResource TextMuted}" FontSize="10" Margin="0,5,0,0"/></StackPanel></Border>
+   </DockPanel></Border>
+   <ScrollViewer Grid.Column="1" VerticalScrollBarVisibility="Auto"><ContentControl x:Name="PageHost" Margin="28,24,28,30"/></ScrollViewer>
+  </Grid>
+  <Border Grid.Row="2" Background="#0D0915" BorderBrush="#21162F" BorderThickness="0,1,0,0"><DockPanel Margin="18,0"><TextBlock Text="LECUS UTILITY  •  LOCAL WINDOWS CONTROL CENTER" Foreground="#756987" FontSize="9" VerticalAlignment="Center"/><TextBlock DockPanel.Dock="Right" x:Name="VersionText" Text="BUILD 1.0 • .NET 8" Foreground="#756987" FontSize="9" VerticalAlignment="Center"/></DockPanel></Border>
+ </Grid>
+</Window>
